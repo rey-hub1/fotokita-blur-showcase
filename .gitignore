@@ -1,0 +1,16 @@
+
+.venv/
+__pycache__/
+rekaman/
+kamera.json
+*.mp3
+*.task
+*.tflite
+!.env.example
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+.next/
+dist/
+node_modules/
